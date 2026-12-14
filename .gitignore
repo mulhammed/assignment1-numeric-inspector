@@ -1,0 +1,8 @@
+# Compiled files
+*.exe
+*.obj
+*.o
+
+# Temporary files
+*.tmp
+*.bak
