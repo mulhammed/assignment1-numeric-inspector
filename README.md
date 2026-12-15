@@ -29,7 +29,7 @@ NASM uses different directives to define data of different sizes
 2. Decimal (base 10): uses 0-9
 3. Hexadecimal (base 16): uses 0-9 and A-F
 
-The CPU represents data in binary, and hexadecimal is shorter way to display binary values.
+The CPU represents data in binary, and hexadecimal is a shorter way to display binary values.
 
 Example: byte_value in different number systems
 
@@ -122,4 +122,4 @@ All results and stored values match the expected values in the SASM debugger. Th
 6. Start debugging and inspect the Registers and Memory windows.
 
 ## 6. Reflection
-I learned how registers, memory and instructions work together. The main challenges were choosing correcr operand sizes and understanding division. Unlik C++, assembly requires direct control over registers and memory, giving me better understanding of low-level programing.
+I learned how registers, memory and instructions work together. The main challenges were choosing correct operand sizes and understanding division. Unlike C++, assembly requires direct control over registers and memory, giving me a better understanding of low-level programming.
